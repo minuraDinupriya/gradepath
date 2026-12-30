@@ -1,0 +1,17 @@
+# Private academic records
+*.pdf
+*.PDF
+/private/
+/exports/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Editor and operating system files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
